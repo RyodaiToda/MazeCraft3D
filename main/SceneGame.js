@@ -225,10 +225,10 @@ class SceneGame extends MyScene {
         this.message.text("GameClear", 200, 60);
         texture(this.message);
         this.message.textSize(30);
-        this.message.text("¥nScoreTime : " + this.scoreTime + "[s]", 200, 60);
+        this.message.text("\nScoreTime : " + this.scoreTime + "[s]", 200, 60);
         texture(this.message);
         this.message.textSize(30);
-        this.message.text("¥n¥nPress E key", 200, 60);
+        this.message.text("\n\nPress E key", 200, 60);
         texture(this.message);
         rotateX(18.4);
         plane(400, 150);

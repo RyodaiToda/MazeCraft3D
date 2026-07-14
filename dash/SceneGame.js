@@ -185,7 +185,7 @@ class SceneGame extends MyScene {
         this.message.text("GameOver", 200, 80);
         texture(this.message);
         this.message.textSize(30);
-        this.message.text("¥nPress E key", 200, 80);
+        this.message.text("\nPress E key", 200, 80);
         texture(this.message);
         rotateX(18.4);
         plane(400, 150);

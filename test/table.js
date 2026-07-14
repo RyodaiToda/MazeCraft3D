@@ -326,7 +326,7 @@ function invereseX(num) {
 
 function convertToCSV(arr) {
     const separator = ',';
-    return arr.map(row => row.map(item => `${item}`).join(separator)).join('¥n');
+    return arr.map(row => row.map(item => `${item}`).join(separator)).join('\n');
 }
 
 function downloadCsv() {
@@ -363,7 +363,7 @@ function handleFile(file) {
         reader.onload = function (e) {
             // 読み込んだCSVデータを処理
             var csvContent = e.target.result;
-            var csvRows = csvContent.split('¥n');
+            var csvRows = csvContent.split('\n');
             var csvArray = [];
 
             var rowData = [];
