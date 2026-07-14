@@ -4,7 +4,7 @@ p5.js（WEBGLモード）を用いた、ブラウザ上で「オブジェクト�
 
 ## デモ
 
-![demo](demo/demo.gif)
+![demo](demo/demo-converted.gif)
 
 より高画質な動画は [demo/demo.mp4](demo/demo.mp4) からご覧いただけます。
 
