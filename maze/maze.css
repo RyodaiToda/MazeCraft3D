@@ -1,0 +1,61 @@
+.custom-button {
+    background-color: #FFFFFF;
+    /* ボタンの背景色 */
+    color: #000;
+    /* ボタンの�?キスト色 */
+    /*border: none; */
+    /* ボ�?�ダーを削除 */
+    padding: 10px 20px;
+    /* パディングを追�? */
+    /*border-radius: 5px;*/
+    /* ボ�?�ダーの角を丸くす�? */
+    cursor: pointer;
+    /* ホバーエフェクト用にカーソルを変更 */
+    /*font-size: 16px;*/
+    /* フォントサイズを設�? */
+    font-size: 150%;
+}
+
+/* ホバーエフェクトを追�? */
+.custom-button:hover {
+    background-color: #e0e0e0;
+}
+
+
+table {
+    border-collapse: collapse;
+    max-width: 800px; /*幅を300pxに固定 */
+    /*width: 100%;*/
+}
+
+table, td {
+    border: 1px solid black;
+}
+
+td {
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.cell-state-0 {
+    background-color: #ffffff;
+}
+
+.cell-state-1 {
+    background-color: #fa7800;
+}
+
+.cell-state-2 {
+    background-color: #00ffff;
+}
+
+.cell-state-3 {
+    background-color: #ff0000;
+}
+
+.cell-state-4 {
+    background-color: #2600ff;
+}

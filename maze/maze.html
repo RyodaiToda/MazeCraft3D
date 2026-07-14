@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="maze.css">
+    <script src="maze.js"></script>
+    <title>迷路を作ろう</title>
+
+
+</head>
+
+<body>
+
+    <p>
+        <a href="../main/main.html">main</a>
+    </p>
+
+
+    <button onclick="addRow()" class="custom-button">行を追加</button>
+    <button onclick="removeRow()" class="custom-button">行を削除</button>
+    <button onclick="addColumn()" class="custom-button">列を追加</button>
+    <button onclick="removeColumn()" class="custom-button">列を削除</button>
+    <button onclick="getTableState()" class="custom-button">データを送る</button>
+    <br><br>
+
+    <table id="myTable">
+    </table>
+
+
+    <br>
+
+    色
+    <table>
+        <td class="cell-state-0">道</td>
+        <td class="cell-state-1">壁</td>
+        <td class="cell-state-2">スタート</td>
+        <td class="cell-state-3">ゴール</td>
+        <td class="cell-state-4">ペンギン</td>
+    </table>
+
+
+    <script>initializeTable();</script>
+
+</body>
+
+</html>

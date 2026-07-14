@@ -1,0 +1,125 @@
+/*<@charset "UTF-8"; >*/
+
+table {
+	border-collapse: collapse;
+	/* セルの�?界線を1つの�?界線に統�? */
+}
+
+th,
+td {
+	font-size: 150%;
+	width: 100px;
+	border: 1px solid black;
+	/* セルの�?界線を設�? */
+	padding: 5px;
+	/* セル�?のコン�?ン�?と�?界線�?�間�?�スペ�?�スを追�??��任意�?�値?�? */
+	vertical-align: top;
+	/* �?キストを上揃えにする */
+}
+
+input[type="file"] {
+	background-color: #FFFFFF;
+	/* ボタンの背景色 */
+	color: #000;
+	/* ボタンの�?キスト色 */
+	/*border: none;*/
+	/* ボ�?�ダーを削除 */
+	padding: 10px 20px;
+	/* パディングを追�? */
+	/*border-radius: 5px;*/
+	/* ボ�?�ダーの角を丸くす�? */
+	cursor: pointer;
+	/* ホバーエフェクト用にカーソルを変更 */
+	/*font-size: 16px;*/
+	/* フォントサイズを設�? */
+	font-size: 150%;
+}
+
+#canvas-container {
+	display: flex;
+	font-family: 'Noto Sans JP', sans-serif;
+}
+
+.left {
+	float: left;
+}
+
+.right {
+	float: right;
+}
+
+.box1 {
+	width: 200px;
+	height: 100px;
+	background-color: chartreuse;
+}
+
+.box2 {
+	width: 200px;
+	height: 100px;
+	background-color: rgb(0, 47, 255);
+}
+
+.box3 {
+	width: 200px;
+	height: 100px;
+	background-color: rgb(255, 81, 0);
+}
+
+
+.custom-button {
+	background-color: #FFFFFF;
+	/* ボタンの背景色 */
+	color: #000;
+	/* ボタンの�?キスト色 */
+	/*border: none; */
+	/* ボ�?�ダーを削除 */
+	padding: 10px 20px;
+	/* パディングを追�? */
+	/*border-radius: 5px;*/
+	/* ボ�?�ダーの角を丸くす�? */
+	cursor: pointer;
+	/* ホバーエフェクト用にカーソルを変更 */
+	/*font-size: 16px;*/
+	/* フォントサイズを設�? */
+	font-size: 150%;
+}
+
+/* ホバーエフェクトを追�? */
+.custom-button:hover {
+	background-color: #e0e0e0;
+}
+
+input[type="checkbox"] {
+	position: relative;
+	width: 32px;
+	height: 32px;
+	border: 1px solid #000;
+	vertical-align: -5px;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+}
+
+input[type="checkbox"]:checked:before {
+	position: absolute;
+	top: 2px;
+	left: 8px;
+	transform: rotate(50deg);
+	width: 8px;
+	height: 16px;
+	border-right: 4px solid #000;
+	border-bottom: 4px solid #000;
+	content: '';
+}
+
+select {
+	width: 90px;
+	height: 32px;
+	border: 1px solid;
+	font-size: 20px;
+}
+
+h1 {
+	font-family: 'Noto Sans JP', sans-serif;
+}

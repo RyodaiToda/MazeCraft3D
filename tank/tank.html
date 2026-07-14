@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="table.css">
+    <title>オブジェクトを作ろう</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/p5.js"></script>
+
+    <script src="vector.js"></script>
+    <script src="tank.js"></script>
+    <script src="table.js"></script>
+    <script src="object.js"></script>
+    <script src="camera.js"></script>
+    <script src="Scene.js"></script>
+    <script src="SceneTank.js"></script>
+    <script src="raycast.js"></script>
+    <script src="Matrix3.js"></script>
+
+</head>
+
+<body>
+    <p>
+        <a href="../main/main.html">main</a>
+    </p>
+    <div class="left">
+        <div id="p5canvas"></div>
+    </div>
+
+    <br><br>
+
+    <button onclick="addRow()" class="custom-button">行を追加</button>
+    <button onclick="deleteRow()" class="custom-button">行を削除</button>
+
+    <br><br>
+
+    <button onclick="downloadCsv()" class="custom-button">ダウンロード</button>
+
+    <input type="file" id="fileInput" accept=".csv" style="display: none;">
+    <button onclick="uploadCsv()" class="custom-button">アップロード</button>
+
+    <br><br>
+
+    <button onclick="resetAngle()" class="custom-button">角度リセット</button>
+    <button onclick="resetLocate()" class="custom-button">位置リセット</button>
+
+    <br><br>
+
+    <button onclick="addRowCopy()" class="custom-button">コピー</button>
+    <br><br>
+    <button onclick="invereseX(6)" class="custom-button">x軸反転</button>
+    <button onclick="invereseX(4)" class="custom-button">z軸反転</button>
+
+    <button onclick="sendCSV()" class="custom-button">データを送る</button>
+
+    <br><br>
+
+    <table id="Mytable">
+        <!-- テーブルの内容を編集する要素 -->
+        <tr>
+            <td contenteditable="false">選択</td>
+            <td contenteditable="false">部品</td>
+            <td contenteditable="false">色</td>
+        </tr>
+
+        <tr>
+            <td><input type="checkbox" id="checkbox0" data-row="0" checked /></td>
+            <td>
+                <select id="select0" type="select">
+                    <option value=0>球</option>
+                    <option value=1>箱</option>
+                    <option value=2>板</option>
+                    <option value=3>筒</option>
+                    <option value=4>柱</option>
+                    <option value=5>円すい</option>
+                    <option value=6>半球</option>
+                    <option value=7>半円</option>
+                    <option value=8>三角形</option>
+                </select>
+            </td>
+            <td><input id="colorPicker0" type="color"></td>
+        </tr>
+    </table>
+
+    <select id="selecta" type="select" style="display:none;">
+        <option value=0>球</option>
+        <option value=1>箱</option>
+        <option value=2>板</option>
+        <option value=3>筒</option>
+        <option value=4>柱</option>
+        <option value=5>円すい</option>
+        <option value=6>半球</option>
+        <option value=7>半円</option>
+        <option value=8>三角形</option>
+    </select>
+
+    <script>
+
+        var colorPicker = document.getElementById("colorPicker0");
+        colorPicker.addEventListener("input", function () {
+            const selectedColor = colorPicker.value;
+            const colorDisplay = document.getElementById("colorPicker0");
+            //colorDisplay.style.backgroundColor = selectedColor;
+            //console.log(this.value);
+            tableToArray();
+            inputData();
+        });
+
+        var checkbox = document.getElementById("checkbox0");
+        checkbox.addEventListener("input", function () {
+            //var checkbox0 = event.target;
+            //var isChecked = checkbox0.checked;
+            //var rowNumber = checkbox0.getAttribute('data-row');
+
+            //console.log('行 ' + this.id + ' のチェックボックスの状態: ' + this.checked);
+            //console.log("PI");
+            tableToArray();
+            inputData();
+        });
+
+        var selectbox = document.getElementById("select0");
+        selectbox.addEventListener("input", function () {
+            tableToArray();
+            inputData();
+        })
+
+
+        document.getElementById('fileInput').addEventListener('change', function () {
+            handleFile(this.files[0]);
+        });
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>
